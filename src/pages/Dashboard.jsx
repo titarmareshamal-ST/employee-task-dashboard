@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 function Dashboard() {
   return (
-    <div style={{ textAlign: "center", marginTop: "50px" }}>
+    <div className="container text-center mt-5">
       <h1>Employee Task Dashboard</h1>
 
       <Link to="/tasks">

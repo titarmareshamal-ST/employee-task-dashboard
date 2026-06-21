@@ -182,3 +182,91 @@
     border-right-color: var(--border);
   }
 }
+
+
+/* Cards */
+body.dark .card {
+  background: #1e1e1e;
+  color: white;
+}
+
+/* Inputs */
+body.dark .form-control {
+  background: #2c2c2c;
+  color: white;
+  border: 1px solid #444;
+}
+
+/* Buttons smooth look */
+body.dark button {
+  border: none;
+}
+body.dark {
+  background-color: #121212 !important;
+  color: white !important;
+  min-height: 100vh;
+}
+
+body.light {
+  background-color: #f5f6fa !important;
+  color: black !important;
+  min-height: 100vh;
+}
+#root {
+  min-height: 100vh;
+}
+
+body.dark, body.light {
+  transition: all 0.3s ease;
+}
+body.dark #root {
+  background-color: #121212 !important;
+  min-height: 100vh;
+}
+
+body.light #root {
+  background-color: #f5f6fa !important;
+  min-height: 100vh;
+}
+ody.dark #root {
+  background-color: #121212 !important;
+  min-height: 100vh;
+}
+
+/* 🌙 FULL PAGE BACKGROUND FIX */
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* DARK MODE */
+body.dark {
+  background-color: #121212 !important;
+  color: white !important;
+}
+
+/* LIGHT MODE */
+body.light {
+  background-color: #f5f6fa !important;
+  color: black !important;
+}
+
+/* Force override Bootstrap containers */
+body.dark .container {
+  background: transparent !important;
+}
+
+body.light .container {
+  background: transparent !important;
+}
+
+/* Cards fix */
+body.dark .card {
+  background: #1e1e1e !important;
+  color: white !important;
+}

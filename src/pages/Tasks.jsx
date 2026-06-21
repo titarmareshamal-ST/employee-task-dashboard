@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-function App() {
+function Tasks() {
   const [tasks, setTasks] = useState(() => {
   const savedTasks = localStorage.getItem("tasks");
   return savedTasks ? JSON.parse(savedTasks) : [];
@@ -239,4 +239,4 @@ useEffect(() => {
   );
 }
 
-export default App;
+export default Tasks;
